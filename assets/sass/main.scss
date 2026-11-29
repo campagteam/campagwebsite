@@ -1774,9 +1774,10 @@
 	#main {
 		> header {
 			@include padding(12em, 0);
-			@include vendor('background-image', ('linear-gradient(top, rgba(0,0,0,0.5), rgba(0,0,0,0.5))', 'url("../../images/banner.jpg")'));
+			@include vendor('background-image', ('linear-gradient(top, rgba(0,0,0,0.5), rgba(0,0,0,0.5))', 'url("../../images/camp-pictures/2026/background-secondary.webp")'));
 			background-attachment: fixed;
-			background-position: center center;
+			// Start the fixed photo at the group below the upper tree canopy.
+			background-position: center center, center calc(3em - max(37.5vw, 50vh));
 			background-repeat: no-repeat;
 			background-size: cover;
 			text-align: center;
@@ -1824,6 +1825,7 @@
 		#main {
 			> header {
 				background-attachment: scroll;
+				background-position: center center, center 85%;
 			}
 		}
 	}
@@ -1899,7 +1901,7 @@
 
 	body.landing {
 		#page-wrapper {
-			@include vendor('background-image', ('linear-gradient(top, rgba(0,0,0,0.5), rgba(0,0,0,0.5))', 'url("../../images/banner.jpg")'));
+			@include vendor('background-image', ('linear-gradient(top, rgba(0,0,0,0.5), rgba(0,0,0,0.5))', 'url("../../images/camp-pictures/2026/home-hero.webp")'));
 			background-attachment: fixed;
 			background-position: center center;
 			background-repeat: no-repeat;
@@ -1920,7 +1922,7 @@
 
 			#banner,
 			.wrapper.style4 {
-				@include vendor('background-image', ('linear-gradient(top, rgba(0,0,0,0.5), rgba(0,0,0,0.5))', 'url("../../images/banner.jpg")'));
+				@include vendor('background-image', ('linear-gradient(top, rgba(0,0,0,0.5), rgba(0,0,0,0.5))', 'url("../../images/camp-pictures/2026/home-hero.webp")'));
 				background-position: center center;
 				background-repeat: no-repeat;
 				background-size: cover;
